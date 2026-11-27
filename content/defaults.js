@@ -101,7 +101,7 @@ export const home = {
     ],
     privacyNote: "Your details stay private.",
     image: img("hero", 960, 1200,
-      "A volunteer holds a microphone out to a laughing schoolgirl in a hijab, surrounded by her classmates, at a health outreach in Epe.", "hero"),
+      "A heartfelt moment capturing a smiling schoolgirl in a hijab, surrounded by her classmates during a health outreach.", "hero"),
     mobileImage: null,
     caption: "Listening first, at a girls' health outreach in Epe, Lagos State.",
   },
@@ -114,7 +114,7 @@ export const home = {
     linkHref: "#programmes",
     image: img("about", 880, 704,
       "Women seated in rows listen as volunteers in Victoria's Wellness T-shirts lead a health education session at the front of a community hall.", "section"),
-    caption: "A health education session led by our volunteers.",
+    caption: "A community-centred health awareness session.",
     mission: {
       label: "Our mission",
       lead: "To transform the health and wellbeing of women and girls.",
@@ -230,7 +230,7 @@ export const home = {
       "Hundreds of students in pink berets and uniforms gather in front of Epe Girls' Senior High School."),
     caption: "Students gather for a girls' health outreach, Epe Girls' Senior High School.",
     checksTitle: "Checks offered at our outreaches",
-    checks: ["Hepatitis B", "HIV", "Malaria", "Typhoid (Widal test)", "Cervical screening (Pap smear)", "Blood sugar", "Blood pressure"],
+    checks: ["Hepatitis B", "HIV", "Malaria", "Typhoid (Widal test)", "Cervical screening (Pap smear)", "Blood glucose screening", "Blood pressure assessment"],
     buttonLabel: "See our outreach",
     buttonHref: "#outreach",
   },
@@ -360,7 +360,7 @@ export const home = {
     clips: [
       { video: { local: "media/clip-student-speech.mp4" }, poster: { local: "media/clip-student-speech-poster.jpg" }, caption: "A student gives her speech.", label: "Video: a student in a blue hijab gives a speech at the Benevolence Tour." },
       { video: { local: "media/clip-guest-speaker.mp4" }, poster: { local: "media/clip-guest-speaker-poster.jpg" }, caption: "A guest speaker addresses the students.", label: "Video: a guest speaker talks to the students at the Benevolence Tour." },
-      { video: { local: "media/clip-students-helping.mp4" }, poster: { local: "media/clip-students-helping-poster.jpg" }, caption: "Students lend a hand on the day.", label: "Video: schoolgirls carry a bucket together at a school outreach." },
+      { video: { local: "media/clip-students-helping.mp4" }, poster: { local: "media/clip-students-helping-poster.jpg" }, caption: "Material donation to a school.", label: "Video: schoolgirls carry donated buckets at a school." },
     ],
   },
 
@@ -406,11 +406,11 @@ export const home = {
       },
       {
         question: "How do you help with menstrual health and period poverty?",
-        answer: "Our Girls' Health and Empowerment programme gives menstrual health lessons, hygiene support and sanitary products, so girls can stay confident and in school. We run these sessions in schools, for example at Epe Girls' Senior High School in Lagos State.",
+        answer: "Our Girls' Health and Empowerment programme gives menstrual health lessons, hygiene support and sanitary products, so girls can stay confident and in school. We run these programmes in various schools.",
       },
       {
         question: "What health checks are offered at your outreaches?",
-        answer: "Checks offered at our outreaches include hepatitis B, HIV, malaria, typhoid (Widal test), cervical screening (Pap smear), blood sugar and blood pressure.",
+        answer: "We provide screening services for infectious and communicable diseases, including HIV and viral hepatitis. We also offer risk-based screening and early detection services for non-communicable diseases (NCDs), such as hypertension and diabetes mellitus, alongside other preventive health assessments.\n\nAdditional services include malaria screening, Widal testing where clinically indicated, and cervical cancer screening through Pap smear testing.",
       },
       {
         question: "How can I get support from Victoria's Wellness?",
